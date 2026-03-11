@@ -1,2 +1,3 @@
-text = input("Enter text: ")
+text = "hello"
+
 print(text[::-1])
