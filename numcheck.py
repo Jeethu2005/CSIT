@@ -1,7 +1,6 @@
-num = int(input("Enter number: "))
-for i in range(2, num):
-    if num % i == 0:
-        print("Not Prime")
-        break
+num = 10   # fixed number for Jenkins
+
+if num % 2 == 0:
+    print("Even number")
 else:
-    print("Prime")
+    print("Odd number")
